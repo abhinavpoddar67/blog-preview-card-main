@@ -1,0 +1,58 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: rgb(244, 208, 51);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    height: 30rem;
+    width: 23rem;
+    border: 1px solid black;
+    border-radius: 10px;
+    border-right: 5px solid black;
+    border-bottom: 5px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.img-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    border-radius: 8px;
+}
+
+#learn {
+    border-radius: 2px;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(244, 208, 51);
+}
+
+.text {
+    margin-bottom: 5px;
+    align-self: center;
+    width: 90%;
+}
+
+.avatar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+}
